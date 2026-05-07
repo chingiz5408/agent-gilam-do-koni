@@ -1,0 +1,312 @@
+{
+  "faq": [
+    {
+      "id": "F-001",
+      "kategoriya": "Mahsulot va material",
+      "savol": "Jun va akril gilam qaysi biri yaxshiroq?",
+      "javob": "Jun gilam tabiiy, nafas oluvchi, issiqlikni yaxshi saqlaydi va uzoq yillar davom etadi (20–30 yil). Narxi yuqoriroq. Akril gilam arzonroq, ranglar yorqinroq va namlikka chidamli, lekin jun kabi issiq emas. Zal yoki mehmonxona uchun jun, bola xonasi yoki nam joylarga akril tavsiya etamiz."
+    },
+    {
+      "id": "F-002",
+      "kategoriya": "Mahsulot va material",
+      "savol": "Ipak gilam qanchalik chidamli?",
+      "javob": "Ipak gilam eng hashamatli va nafis material, lekin yuqori trafik joylar uchun mos emas. Ko'proq devor dekoratsiyasi yoki kam yuriladigan xonalarga qo'yiladi. Uzoq umr ko'rishi uchun quyosh nuridan himoya qiling va maxsus tozalovchi vositalardan foydalaning."
+    },
+    {
+      "id": "F-003",
+      "kategoriya": "Mahsulot va material",
+      "savol": "Poliester gilam xavfsizmi bolalar uchun?",
+      "javob": "Ha, poliester gilamlar bolalar uchun xavfsiz — allergen emas, yuvish oson va narxi hamyonbop. Ranglari uzoq davom etadi. Faqat yong'inga qarshi qoplam yo'q, shuning uchun kamin yoniga qo'ymang."
+    },
+    {
+      "id": "F-004",
+      "kategoriya": "Mahsulot va material",
+      "savol": "Jun-ipak aralash gilam nima?",
+      "javob": "Jun-ipak aralash gilam ikki materialning afzalliklarini birlashtiradi: junning mustahkamligi va ipak ning yumshoqligi. Toza ipak kabi qimmat emas, lekin ko'rinishi hashamatli. Premium Farg'ona modelimiz shu materialdan yasalgan."
+    },
+    {
+      "id": "F-005",
+      "kategoriya": "Mahsulot va material",
+      "savol": "Gilam qayerda ishlab chiqariladi?",
+      "javob": "Barcha gilamlarimiz Buxoro viloyati, Kogon tumanidagi o'z zavodimizda ishlab chiqariladi. Zavod maydoni 4500 m², yilik ishlab chiqarish 12 000 dona gilam. An'anaviy o'zbek to'quv texnologiyasidan zamonaviy uskunalar bilan foydalaniladi."
+    },
+    {
+      "id": "F-006",
+      "kategoriya": "O'lcham va tanlash",
+      "savol": "Qaysi o'lcham xonam uchun mos keladi?",
+      "javob": "Odatdagi qoida: gilamning chekkasi devordan 40–60 sm uzoqda bo'lsin. Misol: 4x5 xona uchun 3x4 gilam mos. Katta zallar uchun barcha mebel gilamning ustida turishi kerak (5x6 yoki 4x6). Kichik xona uchun 2x3. Aniq o'lchamingizni aytib qo'ying — biz tavsiya beramiz."
+    },
+    {
+      "id": "F-007",
+      "kategoriya": "O'lcham va tanlash",
+      "savol": "Maxsus o'lchamda buyurtma bersa bo'ladimi?",
+      "javob": "Ha, maxsus o'lcham buyurtmasi mumkin. Minimal buyurtma: 2x2 m. Standart bo'lmagan o'lchamlar 15–20 ish kuni ichida tayyorlanadi. Narx individual hisoblanadi — do'konimizga keling yoki telefon orqali murojaat qiling."
+    },
+    {
+      "id": "F-008",
+      "kategoriya": "O'lcham va tanlash",
+      "savol": "Rang bo'yicha maslahat bera olasizmi?",
+      "javob": "Albatta! Umumiy qoida: kichik xonaga ochiq ranglar (bej, kulrang, och sariq) xona kattaroq ko'rinishini beradi. Katta zallarga to'q va boy ranglar (qizil, ko'k, yashil) issiqlik va hashamat qo'shadi. Devor va mebel rangiga mos kelishi uchun katalog fotorasmlarimizni jo'natishimiz mumkin."
+    },
+    {
+      "id": "F-009",
+      "kategoriya": "Narx va to'lov",
+      "savol": "Narxlarda muzokarachimi?",
+      "javob": "5 dona va undan ortiq buyurtmada 10% chegirma avtomatik qo'llaniladi. Korporativ mijozlar (mehmonxona, ofis, restoran) uchun alohida narxlar mavjud. Yagona dona uchun narxlar katalogda ko'rsatilganidek."
+    },
+    {
+      "id": "F-010",
+      "kategoriya": "Narx va to'lov",
+      "savol": "Qanday to'lov usullari mavjud?",
+      "javob": "Naqd pul, plastik karta (Uzcard, Humo), bank o'tkazmasi, Click va Payme orqali to'lash mumkin. Korporativ buyurtmalarda 30 kunlik kechiktirma to'lov ham mumkin (shartnoma asosida)."
+    },
+    {
+      "id": "F-011",
+      "kategoriya": "Narx va to'lov",
+      "savol": "Bo'lib to'lash imkoniyati bormi?",
+      "javob": "Ha, 3 oyga bo'lib to'lash (0% ustama) mavjud. Shartlar: birinchi to'lov 30%, qolgan 2 qism oyda bir marta. Hujjat sifatida passport talab qilinadi."
+    },
+    {
+      "id": "F-012",
+      "kategoriya": "Yetkazib berish",
+      "savol": "Toshkent bo'ylab yetkazib berasizlarmi?",
+      "javob": "Ha, Toshkent shahar bo'ylab yetkazib berish bepul. Buyurtma kuni yoki keyingi ish kunida yetkazib beriladi. Mahalliy yetkazib berish soat 09:00 dan 19:00 gacha."
+    },
+    {
+      "id": "F-013",
+      "kategoriya": "Yetkazib berish",
+      "savol": "Viloyatlarga yetkazib berish bormi?",
+      "javob": "Ha, barcha viloyatlarga yetkazib beramiz. Muddati 1–3 ish kuni. Narxi gilamning og'irligi va masofaga qarab hisoblanadi — o'rtacha 30 000–80 000 so'm. Samarqand va Buxoroga yetkazib berish ko'pincha bir kunda bo'ladi."
+    },
+    {
+      "id": "F-014",
+      "kategoriya": "Yetkazib berish",
+      "savol": "Gilamni xonaga yoyib berasizlarmi?",
+      "javob": "Ha, yetkazib beruvchilar gilamni xonaga olib kiradi va yoyib qo'yadi. Bu xizmat bepul. Eski gilamni olib ketish ham mavjud — 20 000 so'm qo'shimcha to'lov bilan."
+    },
+    {
+      "id": "F-015",
+      "kategoriya": "Kafolat va qaytarish",
+      "savol": "Kafolat muddati qancha?",
+      "javob": "Barcha mahsulotlarga 2 yil kafolat beriladi. Kafolat ishlab chiqarish nuqsonlari, rang o'chishi (normal foydalanishda) va tikuv yechilishini qamrab oladi. Kafolat talabi uchun chek va mahsulot ID kerak."
+    },
+    {
+      "id": "F-016",
+      "kategoriya": "Kafolat va qaytarish",
+      "savol": "Yoqmasa qaytara olamanmi?",
+      "javob": "Ha, sotib olgan kundan boshlab 14 kun ichida qaytarsa bo'ladi — agar gilam ishlatilmagan va original holatda bo'lsa. Tozalangan, foydalanilgan yoki maxsus buyurtma gilamlar qaytarilmaydi. Pul 3 ish kuni ichida qaytariladi."
+    },
+    {
+      "id": "F-017",
+      "kategoriya": "Kafolat va qaytarish",
+      "savol": "Gilam yetkazib berishda shikastlangan bo'lsa nima qilaman?",
+      "javob": "Yetkazib berish paytida shikastlanish aniqlansa — qabul qilmang va darhol bizga qo'ng'iroq qiling (+998 71 234 56 78). 24 soat ichida almashtirish yoki to'liq pul qaytarish kafolatlanadi."
+    },
+    {
+      "id": "F-018",
+      "kategoriya": "Parvarish va tozalash",
+      "savol": "Gilam uyda qanday tozalanadi?",
+      "javob": "Har hafta changyutgich bilan tozalang (unikal tomoni — ikkala tomonidan). Kichik dog'lar uchun nam salfetkani gilam bo'yicha — HECH QACHON ishqalamang, faqat bosing. Jun gilam uchun maxsus jun shampuni ishlating. Akril va poliester uchun oddiy suyuq sabun yetarli."
+    },
+    {
+      "id": "F-019",
+      "kategoriya": "Parvarish va tozalash",
+      "savol": "Gilam qovurishga berishim kerakmi?",
+      "javob": "Yiliga 1–2 marta professional tozalash tavsiya etiladi, ayniqsa jun va ipak gilamlar uchun. Bizda hamkor tozalash xizmati mavjud — narxi 1 m² uchun 15 000 so'm. Gilamni bepul olib ketib, tozalab qaytaramiz."
+    },
+    {
+      "id": "F-020",
+      "kategoriya": "Parvarish va tozalash",
+      "savol": "Gilam ostida sichqon yoki hasharot bo'lmasligi uchun nima qilish kerak?",
+      "javob": "Jun gilam ostiga antimos (mothball) qo'ying, lekin to'g'ridan-to'g'ri gilam bilan tegmasin. Gilamni muntazam qovurib, quyosh nurida biroz ushlab turing. Har yil gilam ostini ham tozalang. Zamonaviy akril va poliester gilamlarga hasharotlar kamroq jalb bo'ladi."
+    },
+    {
+      "id": "F-021",
+      "kategoriya": "Parvarish va tozalash",
+      "savol": "Gilam ustiga mebel qo'ysa gilam bukilib qoladimi?",
+      "javob": "Og'ir mebel (shkaf, divan) ostiga maxsus gilam himoyalovchi disklar qo'ying — biz bepul beramiz. Jun gilamda bosim izlari vaqt o'tishi bilan o'z-o'zidan tiklanadi; akril va poliesterda qiyin. Haftasiga bir marta mebel bir necha santimetr siljitilsa yaxshi bo'ladi."
+    },
+    {
+      "id": "F-022",
+      "kategoriya": "Do'kon va xizmat",
+      "savol": "Do'konga kelmasdan ham buyurtma bera olamanmi?",
+      "javob": "Ha, to'liq online xizmat mavjud: katalogni saytdan ko'ring, Instagram yoki Telegram orqali yoki telefon (+998 71 234 56 78) orqali buyurtma bering. To'lov Click/Payme orqali, yetkazib berish uyingizga."
+    },
+    {
+      "id": "F-023",
+      "kategoriya": "Do'kon va xizmat",
+      "savol": "Namuna ko'ra olamanmi (sinab ko'rish)?",
+      "javob": "Ha, do'konimizga kelib barcha modellarni jonli ko'ra olasiz. Shuningdek, biz 3 ta namuna (kichik bo'lak) uyingizga bepul yuboramiz — xona interyeringizga mos kelishini tekshirib, keyin xarid qilasiz."
+    },
+    {
+      "id": "F-024",
+      "kategoriya": "Do'kon va xizmat",
+      "savol": "Korporativ buyurtmalar qabul qilasizlarmi?",
+      "javob": "Ha, mehmonxonalar, ofislar, restoranlar va davlat idoralari uchun korporativ buyurtmalar qabul qilamiz. Afzalliklar: 15–25% chegirma, muddatli to'lov, shartnoma, hisobvaraq-faktura. Biz 50 dan ortiq korporativ mijozga xizmat ko'rsatamiz."
+    },
+    {
+      "id": "F-025",
+      "kategoriya": "Do'kon va xizmat",
+      "savol": "Eski gilamni sotib olasizlarmi?",
+      "javob": "Ba'zi hollarda antiqa yoki nadir gilamlarni baholash uchun qabul qilamiz. Oddiy eski gilamlarni sotib olmaydi, lekin yangi gilam sotib olganda eski gilamni 20 000 so'mga olib ketish xizmatimiz bor."
+    },
+    {
+      "id": "F-026",
+      "kategoriya": "Raqobat va farq",
+      "savol": "Boshqa do'konlardan farqingiz nima?",
+      "javob": "1) O'z zavodimiz bor — vositachisiz narx. 2) Barcha gilamlar O'zbekistonda ishlab chiqariladi. 3) 2 yil kafolat — bozorda kamdan-kam. 4) Bepul yetkazib berish va yoyib qo'yish. 5) 14 kunlik qaytarish huquqi. 6) Professional tozalash xizmati."
+    },
+    {
+      "id": "F-027",
+      "kategoriya": "Raqobat va farq",
+      "savol": "Import gilam va sizning gilamingiz farqi?",
+      "javob": "Import gilamlar (Xitoy, Turkiya, Eron) arzonroq bo'lishi mumkin, lekin sifat nazorati qiyin. Bizning gilamlar mahalliy iqlimga moslashtirilgan, ta'mirlash va parvarish bo'yicha to'liq qo'llab-quvvatlash bor. Shuningdek, mahalliy ishlab chiqaruvchini qo'llab-quvvatlaysiz."
+    },
+    {
+      "id": "F-028",
+      "kategoriya": "Texnik savollar",
+      "savol": "Gilam ostiga taglik (podlozhka) kerakmi?",
+      "javob": "Ha, tavsiya etiladi. Taglik gilamni siljishdan saqlaydi, xizmat muddatini 30–40% uzaytiradi va tovushni kamaytiradi. Bizda kauchuk tagliklar mavjud: 1 m² narxi 25 000 so'm. Yetkazib berish bilan birga o'rnatib beramiz."
+    },
+    {
+      "id": "F-029",
+      "kategoriya": "Texnik savollar",
+      "savol": "Gilam qanchalik yong'inga chidamli?",
+      "javob": "Jun gilam tabiiy ravishda yong'inga chidamli (B1 sinfi) — olovni o'z-o'zidan o'chira oladi. Akril va poliester gilamlar yonishi mumkin. Kamin yoki isitish qurilmalari yoniga faqat jun gilam qo'ying."
+    },
+    {
+      "id": "F-030",
+      "kategoriya": "Texnik savollar",
+      "savol": "Gilamda statik elektr bo'ladimi?",
+      "javob": "Sintetik gilamlar (akril, poliester) qishda past namlikda statik elektr berishi mumkin. Yechim: antistatik purkagich ishlating yoki namlagich qo'ying. Jun gilamlar tabiiy ravishda antistatik — bu muammo bo'lmaydi."
+    },
+    {
+      "id": "F-031",
+      "kategoriya": "Texnik savollar",
+      "savol": "Gilamning hidi qanchalik davom etadi?",
+      "javob": "Yangi gilam kelganda tabiiy material hidi bo'ladi — bu normal. Jun gilamda 3–7 kun, sintetikda 1–3 kun. Tezroq ketishi uchun xonani yaxshi shamollatib turing. Hid zararli emas."
+    },
+    {
+      "id": "F-032",
+      "kategoriya": "Maxsus hollar",
+      "savol": "Uy hayvonlarim bor, qaysi gilam mos?",
+      "javob": "Uy hayvonlari bor bo'lsa qisqa tuklangan (low-pile) akril yoki poliester gilamni tanlang — tuk orasiga tuz va tuk kamroq yig'iladi. Jun gilamdan saqlaning — it va mushuk tuki gilam tolasiga o'rnashib qoladi. Antistatik qoplam ham foydali."
+    },
+    {
+      "id": "F-033",
+      "kategoriya": "Maxsus hollar",
+      "savol": "Allergiyam bor, qaysi gilam xavfsiz?",
+      "javob": "Allergenlar uchun eng xavfsiz: qisqa tuklangan poliester yoki bambuk gilamlar — changni kam ushlab turadi. Jun gilam tabiiy bo'lsa ham ba'zi odamlarda allergia qiladi. Gilamni tez-tez changyutgich bilan tozalash va yiliga bir marta professional tozalash tavsiya etiladi."
+    },
+    {
+      "id": "F-034",
+      "kategoriya": "Maxsus hollar",
+      "savol": "Oshxona yoki vanna xonasiga gilam qo'ysa bo'ladimi?",
+      "javob": "Oshxonaga kichik gilam (dastgoh oldiga) qo'ysa bo'ladi — lekin yog' va suv uchun sintetik, yuviladigan gilam tanlang. Vanna xonasiga maxsus suv o'tkazmaydigan banan yoki mikrofiber gilam mos. Oddiy to'qilgan gilamni nam joylarga qo'ymang — chirib ketadi."
+    },
+    {
+      "id": "F-035",
+      "kategoriya": "Maxsus hollar",
+      "savol": "Zinapoya uchun gilam bormi?",
+      "javob": "Ha, zinapoya uchun maxsus tor gilamlar (runner) bor: 0.8x3 m, 0.8x5 m. Material: jun yoki akril, qalin va chidamli. Narxi 350 000 dan boshlanadi. O'rnatish uchun maxsus guruchlar (klipslar) bilan birga yetkazib beramiz."
+    }
+  ,
+    {
+      "id": "F-036",
+      "kategoriya": "Qaytarish va almashtirish",
+      "savol": "Gilamni qaytarish uchun nima kerak?",
+      "javob": "Sotib olgan kundan 14 kun ichida qaytarish mumkin. Kerakli hujjatlar: 1) Chek yoki to'lov tasdiqnomasi, 2) Gilam original holatda (ishlatilmagan, dog'siz, original qadoqda). Bizning xodim uyingizga kelib gilamni olib ketadi — siz hech qayerga bormasligingiz kerak."
+    },
+    {
+      "id": "F-037",
+      "kategoriya": "Qaytarish va almashtirish",
+      "savol": "Gilam yoqmasa boshqasiga almashtirib berasizlarmi?",
+      "javob": "Ha, 14 kun ichida almashtirib beramiz. Agar yangi gilam narxi yuqoriroq bo'lsa, farqini to'laysiz; arzonroq bo'lsa, farq qaytariladi. Almashtirish uchun do'konga kelishingiz yoki bizga qo'ng'iroq qilishingiz kifoya — xodimlarimiz o'zlari kelib almashtirib ketadi."
+    },
+    {
+      "id": "F-038",
+      "kategoriya": "Qaytarish va almashtirish",
+      "savol": "Maxsus buyurtma gilam qaytariladimi?",
+      "javob": "Maxsus o'lcham yoki rangda buyurtma qilingan gilamlar qaytarilmaydi — bu standart qoida, chunki ular boshqa xaridorga sotilmaydi. Shuning uchun maxsus buyurtmadan oldin namuna ko'rib, aniq o'lcham va rangni tasdiqlang."
+    },
+    {
+      "id": "F-039",
+      "kategoriya": "Qaytarish va almashtirish",
+      "savol": "Pul qaytarilishi qancha vaqt oladi?",
+      "javob": "Naqd to'lov qaytarish: 1 ish kuni. Plastik karta (Uzcard, Humo): 3–5 ish kuni. Click/Payme: 1–3 ish kuni. Bank o'tkazmasi: 3–7 ish kuni. Pul qaytarish jarayoni boshlanganligini SMS orqali xabardor qilamiz."
+    },
+    {
+      "id": "F-040",
+      "kategoriya": "Qaytarish va almashtirish",
+      "savol": "Kafolat muddatida nuqson chiqsa nima qilaman?",
+      "javob": "Darhol bizga qo'ng'iroq qiling yoki Telegram/Instagram orqali nuqsonning rasmini yuboring. Xodimimiz 48 soat ichida uyingizga kelib tekshiradi. Ishlab chiqarish nuqsoni tasdiqlansa: bepul ta'mirlash yoki to'liq almashtirish. Mexanik shikast (kesik, yonish) kafolatga kirmaydi."
+    },
+    {
+      "id": "F-041",
+      "kategoriya": "Olib ketish xizmati",
+      "savol": "Eski gilamni olib ketib berasizlarmi?",
+      "javob": "Ha, yangi gilam yetkazib berishda eski gilamni olib ketish xizmati mavjud. Narxi: Toshkent ichida 20 000 so'm, viloyatlarda yetkazib berish narxiga qo'shiladi. Eski gilam hajmidan qat'i nazar bir narx. Oldindan aytib qo'ysangiz, yetkazib beruvchilar kerakli narsalarni olib keladi."
+    },
+    {
+      "id": "F-042",
+      "kategoriya": "Olib ketish xizmati",
+      "savol": "Gilamni professional tozalashga olib ketasizlarmi?",
+      "javob": "Ha, tozalash xizmatimiz bor: uyingizdan olib ketib, tozalab, qaytarib olib kelamiz. Muddati 2–3 ish kuni. Narxi: 1 m² uchun 15 000 so'm (minimal buyurtma 2 m²). Jun va ipak gilamlar uchun maxsus yumshoq tozalash usuli qo'llaniladi. Oldindan qo'ng'iroq qilib ro'yxatdan o'ting."
+    },
+    {
+      "id": "F-043",
+      "kategoriya": "Olib ketish xizmati",
+      "savol": "Ta'mirlash uchun ham olib ketasizlarmi?",
+      "javob": "Ha, gilam chetlari yechilsa, tuk to'kilsa yoki kichik teshik bo'lsa — olib ketib ta'mirlab qaytaramiz. Ta'mirlash narxi: kichik (10 sm gacha) — 30 000 so'm, o'rta (30 sm gacha) — 80 000 so'm, katta — individual hisob. Olib ketish-qaytarish bepul (Toshkent ichida)."
+    },
+    {
+      "id": "F-044",
+      "kategoriya": "Olib ketish xizmati",
+      "savol": "Gilamni saqlashga qabul qilasizlarmi (mavsumiy saqlash)?",
+      "javob": "Ha, mavsumiy saqlash xizmati bor — ko'pchilik yozda gilam yig'ib qo'yadi. Saqlash shartlari: quruq, shamollaydigan omborxona, gilam rulonga o'rab himoya qoplam bilan saqlanadi. Narxi: oyiga 1 m² uchun 5 000 so'm. Minimal muddat 1 oy. Olib kelish-olib ketish alohida haq."
+    },
+    {
+      "id": "F-045",
+      "kategoriya": "Ish sifati",
+      "savol": "Gilamlar qanday sifat nazoratidan o'tadi?",
+      "javob": "Zavodimizdagi sifat nazorati 3 bosqichli: 1) Xom ashyo kirish nazorati — materiallar laboratoriyada tekshiriladi. 2) Ishlab chiqarish jarayonida har 100 m² sifat nazorati. 3) Chiqish nazorati — har bir gilam alohida ko'rib chiqiladi, nuqsonli mahsulot sotuvga chiqarilmaydi. ISO 9001:2015 sertifikatiga egamiz."
+    },
+    {
+      "id": "F-046",
+      "kategoriya": "Ish sifati",
+      "savol": "Gilamlar qancha yilga mo'ljallangan?",
+      "javob": "Materialga qarab: Jun gilam — 20–30 yil (to'g'ri parvarishda). Ipak gilam — 15–25 yil (past trafik joyda). Akril gilam — 10–15 yil. Poliester gilam — 7–12 yil. Jun-ipak aralash — 15–20 yil. Ushbu muddatlar normal foydalanish va muntazam parvarishda amal qiladi."
+    },
+    {
+      "id": "F-047",
+      "kategoriya": "Ish sifati",
+      "savol": "Rangi tez o'chadimi?",
+      "javob": "Yo'q. Biz faqat sertifikatlangan bo'yoqlar ishlatamiz — GOST R 51603 standartiga mos. Jun gilamlarda tabiiy bo'yoqlar (krans, indigofera) ishlatiladi: ular vaqt o'tishi bilan yanada chuqur tus oladi, o'chmaydi. Sintetik bo'yoqlar uchun UV-bardosh texnologiya qo'llaniladi. Quyosh nuri to'g'ridan-to'g'ri tushmasligi uchun parda tutish tavsiya etiladi."
+    },
+    {
+      "id": "F-048",
+      "kategoriya": "Ish sifati",
+      "savol": "Gilam tikuv (chok) sifati qanday?",
+      "javob": "Gilamlar mashinali va qo'l tikuv kombinatsiyasida tayyorlanadi. Chet qismlari (hem) ikki qat kuchaytirilgan — eng ko'p eyiladigan joy. Kafolat muddatida tikuv yechilsa, bepul ta'mirlaymiz. Sotib olishdan oldin gilamning chetlarini tekshiring — tikuvlar tekis va mustahkam bo'lishi kerak."
+    },
+    {
+      "id": "F-049",
+      "kategoriya": "Ish sifati",
+      "savol": "Gilam qanchalik qalin bo'lishi kerak?",
+      "javob": "Qalinlik maqsadga qarab: Oshxona/koridor (yuqori trafik) — 6–10 mm (past pile, chidamli). Yotoq xona — 15–25 mm (yumshoq, issiq). Zal/mehmonxona — 10–15 mm (o'rta, ko'rinishli). Zinapoya — 8–12 mm (xavfsiz, sirg'anmaydi). Qalinroq = issiqroq va yumshoqroq, lekin tozalash qiyinroq."
+    },
+    {
+      "id": "F-050",
+      "kategoriya": "Ish sifati",
+      "savol": "Gilamda tuk to'kilishi normalmi?",
+      "javob": "Yangi gilam birinchi 2–4 haftada biroz tuk to'kadi — bu normal, yangi tolalar o'zini o'rnatib olayotgan bo'ladi. Changyutgich bilan muntazam tozalash yetarli. Agar 1 oydan keyin ham ko'p to'kilsa — bu nuqson hisoblanadi va kafolat bo'yicha ta'mir yoki almashtirish qilinadi."
+    },
+    {
+      "id": "F-051",
+      "kategoriya": "Ish sifati",
+      "savol": "O'zbek gilamlari xorijiy gilamlardan qaysi jihatdan ustunmi?",
+      "javob": "O'zbek gilamlari, ayniqsa Buxoro va Samarqand uslublari, quyidagi jihatlari bilan ajralib turadi: 1) Qo'l ishlari — har bir gilam alohida e'tibor bilan to'qiladi. 2) Tabiiy bo'yoqlar — kimyoviy reaktsiyasiz. 3) Naqsh boyligi — asrlik an'anaviy geometrik va islimiy naqshlar. 4) Mahalliy iqlimga moslashtirilgan. 5) Kollektor va antiqa gilam sifatida qadri oshib boradi."
+    }
+  ]
+}
+

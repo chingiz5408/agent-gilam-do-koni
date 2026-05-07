@@ -1,0 +1,58 @@
+{
+  "products": [
+    {
+      "id": "SG-001",
+      "nomi": "Klassik Buxoro",
+      "material": "Jun",
+      "rang": "Qizil-oltin",
+      "olchamlar": {
+        "2x3": {"narx": 850000, "ombor": 12},
+        "3x4": {"narx": 1600000, "ombor": 7},
+        "4x5": {"narx": 2800000, "ombor": 3}
+      }
+    },
+    {
+      "id": "SG-002",
+      "nomi": "Zamonaviy Toshkent",
+      "material": "Akril",
+      "rang": "Kulrang-bej",
+      "olchamlar": {
+        "1.5x2": {"narx": 420000, "ombor": 20},
+        "2x3": {"narx": 750000, "ombor": 15},
+        "3x4": {"narx": 1400000, "ombor": 9}
+      }
+    },
+    {
+      "id": "SG-003",
+      "nomi": "Ipak Samarqand",
+      "material": "Ipak",
+      "rang": "Ko'k-kumush",
+      "olchamlar": {
+        "2x3": {"narx": 2200000, "ombor": 4},
+        "3x4": {"narx": 4100000, "ombor": 2},
+        "4x6": {"narx": 7500000, "ombor": 1}
+      }
+    },
+    {
+      "id": "SG-004",
+      "nomi": "Bolalar Xonasi",
+      "material": "Poliester",
+      "rang": "Ko'p rangli",
+      "olchamlar": {
+        "1.5x2": {"narx": 280000, "ombor": 25},
+        "2x2.5": {"narx": 380000, "ombor": 18}
+      }
+    },
+    {
+      "id": "SG-005",
+      "nomi": "Premium Farg'ona",
+      "material": "Jun-ipak aralash",
+      "rang": "Yashil-oltin",
+      "olchamlar": {
+        "3x4": {"narx": 3200000, "ombor": 5},
+        "4x5": {"narx": 5400000, "ombor": 2},
+        "5x6": {"narx": 8200000, "ombor": 1}
+      }
+    }
+  ]
+}

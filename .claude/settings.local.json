@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(c:\\\\Users\\\\Chingiz\\\\Desktop\\\\agent\\\\muhit\\\\Scripts\\\\pip.exe show *)",
+      "Bash(docker rm *)",
+      "Bash(docker compose *)"
+    ]
+  }
+}

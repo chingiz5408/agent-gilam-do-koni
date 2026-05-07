@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gilam Do'koni | AI Yordamchi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h1>Gilam Do'koni</h1>
+                <p>AI Yordamchi</p>
+            </div>
+            <div class="sidebar-stats">
+                <div class="stat-item">
+                    <span class="stat-label">Xabarlar</span>
+                    <span id="msg-count" class="stat-value">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Redis</span>
+                    <span id="redis-status" class="stat-value">...</span>
+                </div>
+            </div>
+            <div class="sidebar-tools">
+                <h3>Mavjud toollar:</h3>
+                <ul>
+                    <li>semantic_product_search</li>
+                    <li>product_catalog</li>
+                    <li>stock_check</li>
+                    <li>price_calculator</li>
+                    <li>company</li>
+                    <li>calculator</li>
+                    <li>submit_complaint</li>
+                    <li>submit_order</li>
+                    <li>faq_search</li>
+                </ul>
+            </div>
+            <button id="clear-btn" class="btn-clear">Suhbatni tozala</button>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="chat-area">
+            <div class="chat-header">
+                <h2>Mahsulotlar, narxlar va ombor bo'yicha AI yordamchi</h2>
+            </div>
+            <div id="chat-messages" class="chat-messages">
+                <!-- Messages will appear here -->
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="user-input" placeholder="Savolingizni yozing..." autocomplete="off">
+                <button id="send-btn">Yuborish</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

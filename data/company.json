@@ -1,0 +1,25 @@
+{
+  "nomi": "Gilam Do'koni",
+  "tavsif": "O'zbekistonning yetakchi gilam ishlab chiqaruvchisi va sotuvchisi. Buxoro, Samarqand va Farg'ona an'anaviy gilamlari hamda zamonaviy dizayn gilamlar bilan ixtisoslashgan.",
+  "manzil": "Toshkent sh., Yunusobod tumani, Amir Temur ko'chasi, 45-uy",
+  "telefon": "+998 71 234 56 78",
+  "email": "info@gilamdonkon.uz",
+  "ish_vaqti": "Dushanba–Shanba: 09:00–18:00, Yakshanba: dam olish kuni",
+  "asos_yili": 2010,
+  "xodimlar": 85,
+  "zavod": {
+    "joylashuv": "Buxoro viloyati, Kogon tumani",
+    "maydon_m2": 4500,
+    "yillik_ishlab_chiqarish": "12 000 dona gilam"
+  },
+  "filiallar": [
+    {"shahar": "Toshkent", "manzil": "Amir Temur ko'chasi 45"},
+    {"shahar": "Samarqand", "manzil": "Registon ko'chasi 12"},
+    {"shahar": "Buxoro",   "manzil": "Mustaqillik xiyoboni 7"}
+  ],
+  "materiallar": ["Jun", "Ipak", "Akril", "Poliester", "Jun-ipak aralash"],
+  "sertifikatlar": ["ISO 9001:2015", "GOST R 51603"],
+  "etkazib_berish": "Toshkent bo'ylab bepul yetkazib berish. Viloyatlarga 1–3 ish kuni.",
+  "kafolat": "Barcha mahsulotlarga 2 yil kafolat beriladi.",
+  "chegirmalar": "5 va undan ortiq dona sotib olganda 10% chegirma. Korporativ mijozlarga alohida narxlar."
+}
