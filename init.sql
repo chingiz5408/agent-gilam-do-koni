@@ -7,6 +7,18 @@ CREATE TABLE IF NOT EXISTS shikoyatlar (
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
+-- Suhbatlar jadvali (session-based chat history)
+CREATE TABLE IF NOT EXISTS suhbatlar (
+    id SERIAL PRIMARY KEY,
+    session_id UUID NOT NULL,
+    user_id VARCHAR(100) NOT NULL,
+    role VARCHAR(20) NOT NULL,
+    content TEXT NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+CREATE INDEX IF NOT EXISTS idx_suhbatlar_session ON suhbatlar(session_id);
+CREATE INDEX IF NOT EXISTS idx_suhbatlar_user ON suhbatlar(user_id);
+
 -- Buyurtmalar jadvali (yangi)
 CREATE TABLE IF NOT EXISTS buyurtmalar (
     id SERIAL PRIMARY KEY,

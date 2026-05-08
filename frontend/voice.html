@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gilam Do'koni | Ovozli Yordamchi</title>
+    <link rel="stylesheet" href="/static/voice-style.css">
+</head>
+<body>
+    <div class="voice-app">
+        <header>
+            <a href="/" class="back-link">← Matnli chat</a>
+            <h1>Ovozli Yordamchi</h1>
+        </header>
+
+        <div id="response-container" class="response-container">
+            <p id="status-text" class="status-waiting">Tugmani bosing va gapiring...</p>
+            <div id="ai-text" class="ai-text"></div>
+        </div>
+
+        <div class="controls">
+            <div id="record-btn" class="record-circle">
+                <div class="inner-circle"></div>
+                <svg class="mic-icon" viewBox="0 0 24 24">
+                    <path d="M12 14c1.66 0 3-1.34 3-3V5c0-1.66-1.34-3-3-3S9 3.34 9 5v6c0 1.66 1.34 3 3 3z"/>
+                    <path d="M17 11c0 2.76-2.24 5-5 5s-5-2.24-5-5H5c0 3.53 2.61 6.43 6 6.92V21h2v-3.08c3.39-.49 6-3.39 6-6.92h-2z"/>
+                </svg>
+            </div>
+        </div>
+    </div>
+    <script src="/static/voice-script.js"></script>
+</body>
+</html>

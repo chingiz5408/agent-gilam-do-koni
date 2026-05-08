@@ -13,9 +13,9 @@ async function checkHealth() {
     try {
         const res = await fetch(`${API_BASE}/health`);
         const data = await res.json();
-        redisStatusEl.textContent = data.redis === "connected" ? "✅" : "❌";
+        redisStatusEl.textContent = data.redis === "connected" ? "Online" : "Offline";
     } catch {
-        redisStatusEl.textContent = "❌";
+        redisStatusEl.textContent = "Offline";
     }
 }
 
@@ -37,7 +37,7 @@ function appendMessage(role, content, isStreaming = false) {
 
     const avatar = document.createElement("div");
     avatar.className = "message-avatar";
-    avatar.textContent = role === "user" ? "🧑" : "🤖";
+    avatar.textContent = role === "user" ? "U" : "A";
 
     const contentDiv = document.createElement("div");
     contentDiv.className = "message-content";

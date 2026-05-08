@@ -111,10 +111,53 @@ def semantic_product_search(query, limit="3"):
     return "\n\n".join(lines)
 
 
+import ast
+import operator
+
+
+_SAFE_OPS = {
+    ast.Add: operator.add,
+    ast.Sub: operator.sub,
+    ast.Mult: operator.mul,
+    ast.Div: operator.truediv,
+    ast.Pow: operator.pow,
+    ast.Mod: operator.mod,
+    ast.FloorDiv: operator.floordiv,
+    ast.USub: operator.neg,
+    ast.UAdd: operator.pos,
+}
+
+
+def _safe_eval(expr: str):
+    """Xavfsiz matematik ifodani hisoblash — eval() oʻrniga."""
+    tree = ast.parse(expr.strip(), mode="eval")
+
+    def _walk(node):
+        if isinstance(node, ast.Expression):
+            return _walk(node.body)
+        if isinstance(node, ast.Constant):
+            if isinstance(node.value, (int, float)):
+                return node.value
+            raise ValueError(f"Noto'g'ri tur: {type(node.value)}")
+        if isinstance(node, ast.BinOp):
+            op_cls = type(node.op)
+            if op_cls not in _SAFE_OPS:
+                raise ValueError(f"Ruxsatsiz operator: {op_cls.__name__}")
+            return _SAFE_OPS[op_cls](_walk(node.left), _walk(node.right))
+        if isinstance(node, ast.UnaryOp):
+            op_cls = type(node.op)
+            if op_cls not in _SAFE_OPS:
+                raise ValueError(f"Ruxsatsiz operator: {op_cls.__name__}")
+            return _SAFE_OPS[op_cls](_walk(node.operand))
+        raise ValueError(f"Ruxsatsiz ifoda qismi: {type(node).__name__}")
+
+    return _walk(tree)
+
+
 def calculator(expression):
     """Matematik ifodani hisoblaydi."""
     try:
-        result = eval(expression)
+        result = _safe_eval(expression)
         return str(result)
     except Exception as e:
         return f"Xatolik: {e}"
@@ -169,7 +212,7 @@ def faq_search(query=""):
         if semantic_results:
             lines = []
             for r in semantic_results:
-                lines.append(f"[{r['kategoriya']}]\n❓ {r['savol']}\n💬 {r['javob']}")
+                lines.append(f"[{r['kategoriya']}]\nSavol: {r['savol']}\nJavob: {r['javob']}")
             return "\n\n---\n\n".join(lines)
     except Exception:
         pass
@@ -190,7 +233,7 @@ def faq_search(query=""):
 
     results = []
     for _, item in top:
-        results.append(f"[{item['kategoriya']}]\n❓ {item['savol']}\n💬 {item['javob']}")
+        results.append(f"[{item['kategoriya']}]\nSavol: {item['savol']}\nJavob: {item['javob']}")
     return "\n\n---\n\n".join(results)
 
 
@@ -353,16 +396,6 @@ TOOLS = {
             "limit": {"type": "string", "description": "Nechta natija (default: 3)"}
         },
         "required": ["query"]
-    },
-    "submit_complaint": {
-        "func": submit_complaint,
-        "description": "Mijozdan shikoyat qabul qiladi va bazaga saqlaydi.",
-        "params": {
-            "ism_familiya": {"type": "string", "description": "Mijozning to'liq ismi"},
-            "telefon": {"type": "string", "description": "Telefon raqami"},
-            "mazmun": {"type": "string", "description": "Shikoyat matni"}
-        },
-        "required": ["ism_familiya", "telefon", "mazmun"]
     },
     "submit_order": {
         "func": submit_order,

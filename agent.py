@@ -1,10 +1,12 @@
 # AI Agent - Asosiy fayl
 import json
 import time
+import threading
 from core.llm import chat_with_tools_stream, chat_stream
 from tools.registry import execute_tool
 from core.timing import QueryTimer
-from core.memory import load_history, save_message, clear_history, history_len
+from core.memory import load_history, save_message, clear_history, history_len, get_or_create_session
+from db import history_db
 
 # Chat history
 system_message = {"role": "system", "content": """Sen Gilam Do'konining AI operatorisan. Mijozlarga professional, samimiy va aniq javob ber. Javoblarda hech qanday emoji, yulduzcha, chiziqcha yoki ortiqcha belgilardan foydalanma. Faqat oddiy matn ishlat.
@@ -45,6 +47,7 @@ def process_input(user_input, user_id: str = "default"):
     timer = QueryTimer()
     timer.start()
 
+    session_id = get_or_create_session(user_id)
     user_message = {"role": "user", "content": user_input}
     history = load_history(user_id)
     request_messages = [system_message] + history + [user_message]
@@ -58,7 +61,7 @@ def process_input(user_input, user_id: str = "default"):
         if event == "token":
             is_first = extra
             if not prefix_printed:
-                print("\n🤖 AI: ", end="", flush=True)
+                print("\nAI: ", end="", flush=True)
                 prefix_printed = True
             if is_first:
                 timer.mark("Birinchi token")
@@ -89,9 +92,9 @@ def process_input(user_input, user_id: str = "default"):
             tool_name = tc["name"]
             tool_input = tc["input"]
 
-            print(f"\n🔧 {tool_name} chaqirilmoqda...")
+            print(f"\nTool: {tool_name} chaqirilmoqda...")
             result = execute_tool(tool_name, json.dumps(tool_input))
-            print(f"📊 Tool data: {result}")
+            print(f"Tool natijasi: {result}")
             timer.mark("Tool bajarish")
 
             tool_result_contents.append({
@@ -104,7 +107,7 @@ def process_input(user_input, user_id: str = "default"):
         request_messages.append(first_assistant_dict)
         request_messages.append(tool_result_message)
 
-        print("\n🤖 AI: ", end="", flush=True)
+        print("\nAI: ", end="", flush=True)
         final_content_buf = []
         for token, is_first in chat_stream(request_messages):
             if is_first:
@@ -120,15 +123,21 @@ def process_input(user_input, user_id: str = "default"):
         save_message(user_id, tool_result_message)
         save_message(user_id, final_assistant)
 
+        final_content = "".join(final_content_buf)
+        threading.Thread(target=history_db._save_pair_sync, args=(session_id, user_id, user_input, final_content), daemon=True).start()
+
     else:
         # --- Tool yo'q: stream allaqachon chiqdi ---
         if prefix_printed:
             print()
         timer.mark("Stream tugadi")
 
-        final_assistant = {"role": "assistant", "content": "".join(first_content_buf)}
+        final_content = "".join(first_content_buf)
+        final_assistant = {"role": "assistant", "content": final_content}
         save_message(user_id, user_message)
         save_message(user_id, final_assistant)
+
+        threading.Thread(target=history_db._save_pair_sync, args=(session_id, user_id, user_input, final_content), daemon=True).start()
 
     print(f"\n   [xotira: {history_len(user_id)} xabar Redis da]")
     timer.report()
@@ -140,7 +149,7 @@ def main():
     print("Suhbatni tozalash uchun: /clear | Chiqish: exit\n")
 
     while True:
-        user_input = input("👤 Siz: ")
+        user_input = input("Siz: ")
 
         if user_input.lower() == "exit":
             print("Xayr!")
